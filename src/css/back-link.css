@@ -1,10 +1,12 @@
 .back-link {
   position: relative;
-  display: inline-block;
-  padding: 4px 8px;
+  display: block;
+  padding: auto;
   margin-top: 32px;
   border: 1px solid;
   border-radius: 8px;
+  max-width: 120px;
+  margin-bottom: 25px;
 }
 .back-link::before {
   content: '';
